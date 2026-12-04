@@ -80,7 +80,7 @@ const validateProgram = map(compose([
           return error('Virheellinen attribuutti KRITEERI ' + criteria)
         })(c).errors))
       if (errors.length > 0) return function () { return {program: {}, errors: errors} }
-      const criteriaComments = _.zipObject(p.criteria.map((c) => c.$.KRITEERI), p.criteria.map((c) => c.$.KOMMENTTI))
+      const criteriaComments = _.zipObject(p.criteria.map((c) => c.$.KRITEERI), p.criteria.map((c) => c.$.KOMMENTTI || c.$.KOMMENTI))
       return function () { return ok({safe: _.isEmpty(criteriaComments), criteria: p.criteria.map((c) => c.$.KRITEERI), criteriaComments: criteriaComments}) }
     })
   ])
@@ -284,4 +284,3 @@ function optionListToArray(field, sep) {
   const arr = field.split(separator).map((s) => s.replace(/[\^\s]/g, ''))
   return _(arr).compact().uniq().value()
 }
-

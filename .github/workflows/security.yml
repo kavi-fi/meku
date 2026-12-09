@@ -10,4 +10,4 @@ on:
 
 jobs:
   security:
-    uses: orangitfi/platform-tooling/.github/workflows/node-security-scan.yml@36d580d22c46bd543824af243f4e37a95c808d38
+    uses: orangitfi/platform-tooling/.github/workflows/node-security-scan.yml@84986f23eaff0bbbd410a116af1161ce3f664e66

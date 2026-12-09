@@ -1,0 +1,13 @@
+name: Security Scan
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: '0 0 * * *'
+
+jobs:
+  security:
+    uses: orangitfi/platform-tooling/.github/workflows/node-security-scan.yml@36d580d22c46bd543824af243f4e37a95c808d38

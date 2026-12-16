@@ -49,7 +49,21 @@ Demo user is `kavi:kavi`
 existing authenticated `DELETE /programs/:id` endpoint.
 
 1. Put the JSON export of programs in the repository root. The script reads
-   the top-level `._id.$oid` value from every entry.
+   the top-level `._id.$oid` value from every entry. You can generate the json-file with a database-query. This is an example that was used when deleting the zero-duration programs.
+   Run from the repository root:
+
+```bash
+docker run --rm \
+  --env MONGO_URL \
+  -v "$PWD:/exports" \
+  mongo:3.6.12 \
+  mongoexport \
+  --uri "$MONGO_URL" \
+  --collection programs \
+  --query '{"deleted":{"$ne":true},"classifications.0.duration":"00:00:00","classifications.0.registrationDate":{"$gte":{"$date":"2026-01-01T00:00:00.000Z"},"$lt":{"$date":"2027-01-01T00:00:00.000Z"}}}' \
+  --jsonArray --pretty \
+  --out /exports/programs-2026-zero-duration-export.json
+````
 2. Set `EXPECTED_ID_COUNT` in
    `scripts/soft-delete-zero-duration-programs.js` to the number of program
    IDs in that export. The explicit confirmation flag must use the same number.

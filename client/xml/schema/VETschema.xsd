@@ -134,7 +134,7 @@
 										&lt;FORMAATTI&gt;DVD&lt;/FORMAATTI&gt;
 										&lt;KOLMIULOTTEINENGRAFIIKKA /&gt;
 										&lt;HUOMAUTUKSIA&gt;FAMILLE FORMIDABLE (UNE),&lt;/HUOMAUTUKSIA&gt;
-										&lt;VALITTUTERMI TYPE="6" KOMMENTI="Sudet uhkaavia ja raatelevat ihmisen." /&gt;
+										&lt;VALITTUTERMI TYPE="6" KOMMENTTI="Sudet uhkaavia ja raatelevat ihmisen." /&gt;
 										&lt;/LUOKITTELU&gt;</xsd:documentation>
                 </xsd:annotation>
                 <xsd:complexType>

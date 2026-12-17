@@ -37,6 +37,9 @@ describe('XML interface', function () {
     cy.task('sendXML', './cypress/integration/add-classification.xml')
     cy.getDataCy('search-page controls query').clear().type('Zero class')
     cy.getDataCy('search-page results result').should('have.length', 1)
+    cy.getDataCy('search-page results result:first').click()
+    cy.getDataCy('search-page results program-box criteria').find('p').should('contain.text', 'legacy spelling comment')
+    cy.getDataCy('search-page results program-box criteria').find('p').should('contain.text', 'correct spelling comment')
   })
 })
 
@@ -99,4 +102,3 @@ const expectedProgram2 = {
   ageAndWarnings: '18 violence',
   criteria: ['Väkivalta (1)', 'Väkivalta (3)', 'Seksi (19)']
 }
-

@@ -486,7 +486,7 @@ background-image: -webkit-gradient(
 			<div class="left"><span class="elements">&lt;HUOMAUTUKSIA&gt;</span>FAMILLE FORMIDABLE (UNE),<span class="elements">&lt;/HUOMAUTUKSIA&gt;</span></div>
 			<div class="left"><span class="elements">&lt;VALITTUTERMI <span class="attributes">KRITEERI</span>=&quot;6&quot; /&gt;</span></div>
 			<div class="left"><span class="elements">&lt;VALITTUTERMI <span class="attributes">KRITEERI</span>=&quot;11&quot; /&gt;</span></div>
-			<div class="left"><span class="elements">&lt;VALITTUTERMI <span class="attributes">KRITEERI</span>=&quot;23&quot; <span class="attributes">KOMMENTI</span>=&quot;comment1&quot; /&gt;</span></div>
+			<div class="left"><span class="elements">&lt;VALITTUTERMI <span class="attributes">KRITEERI</span>=&quot;23&quot; <span class="attributes">KOMMENTTI</span>=&quot;comment1&quot; /&gt;</span></div>
 			<div class="left"><span class="elements">&lt;LUOKITTELUNMAKSAJA&gt;</span>Tarjoaja<span class="elements">&lt;/LUOKITTELUNMAKSAJA&gt;</span></div>
 		<span class="elements">&lt;/LUOKITTELU&gt;</span>
 		</div>
@@ -509,8 +509,8 @@ background-image: -webkit-gradient(
 		<span class="elements">&lt;LUOKITTELU&gt;</span>
 			<div class="left"><span class="elements">&lt;KESTO&gt;</span>01:14:24<span class="elements">&lt;/KESTO&gt;</span></div>
 			<div class="left"><span class="elements">&lt;FORMAATTI&gt;</span>DVD<span class="elements">&lt;/FORMAATTI&gt;</span></div>
-			<div class="left"><span class="elements">&lt;VALITTUTERMI <span class="attributes">KRITEERI</span>=&quot;18&quot; <span class="attributes">KOMMENTI</span>=&quot;comment1&quot;/&gt;</span></div>
-			<div class="left"><span class="elements">&lt;VALITTUTERMI <span class="attributes">KRITEERI</span>=&quot;21&quot; <span class="attributes">KOMMENTI</span>=&quot;comment2&quot;/&gt;</span></div>
+			<div class="left"><span class="elements">&lt;VALITTUTERMI <span class="attributes">KRITEERI</span>=&quot;18&quot; <span class="attributes">KOMMENTTI</span>=&quot;comment1&quot;/&gt;</span></div>
+			<div class="left"><span class="elements">&lt;VALITTUTERMI <span class="attributes">KRITEERI</span>=&quot;21&quot; <span class="attributes">KOMMENTTI</span>=&quot;comment2&quot;/&gt;</span></div>
 			<div class="left"><span class="elements">&lt;LUOKITTELUNMAKSAJA&gt;</span>Tarjoaja<span class="elements">&lt;/LUOKITTELUNMAKSAJA&gt;</span></div>
 		<span class="elements">&lt;/LUOKITTELU&gt;</span>
 		</div>
@@ -532,7 +532,7 @@ background-image: -webkit-gradient(
 		<div class="left"><span class="elements">&lt;KESTO&gt;</span>00:34:24<span class="elements">&lt;/KESTO&gt;</span></div>
 			<div class="left"><span class="elements">&lt;FORMAATTI&gt;</span>VoD<span class="elements">&lt;/FORMAATTI&gt;</span></div>
 			<div class="left"><span class="elements">&lt;VALITTUTERMI <span class="attributes">KRITEERI</span>=&quot;6&quot; /&gt;</span></div>
-			<div class="left"><span class="elements">&lt;VALITTUTERMI <span class="attributes">KRITEERI</span>=&quot;7&quot; <span class="attributes">KOMMENTI</span>=&quot;comment&quot;/&gt;</span></div>
+			<div class="left"><span class="elements">&lt;VALITTUTERMI <span class="attributes">KRITEERI</span>=&quot;7&quot; <span class="attributes">KOMMENTTI</span>=&quot;comment&quot;/&gt;</span></div>
 			<div class="left"><span class="elements">&lt;LUOKITTELUNMAKSAJA&gt;</span>Tarjoaja<span class="elements">&lt;/LUOKITTELUNMAKSAJA&gt;</span></div>
 		<span class="elements">&lt;/LUOKITTELU&gt;</span>
 		</div>
